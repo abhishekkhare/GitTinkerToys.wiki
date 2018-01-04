@@ -1,3 +1,9 @@
+### Help
+- git <verb> --help
+- git commit --help
+- git status --help
+- git push --help
+
 ### Create the repository and connect it to remote. [First Commit]
 - Create a Git Repository on GitHub "GitTinkerToys".
 - mkdir GitTinkerToys --> Make an empty directory
