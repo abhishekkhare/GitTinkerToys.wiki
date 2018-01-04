@@ -1,7 +1,5 @@
-# Create a Git Repository on GitHub "GitTinkerToys".
-
 ### Create the repository and connect it to remote. [First Commit]
-
+- Create a Git Repository on GitHub "GitTinkerToys".
 - mkdir GitTinkerToys --> Make an empty directory
 - cd GitTinkerToys --> Change the directory
 - echo "# GitTinkerToys" >> README.md --> Write a README.md file
