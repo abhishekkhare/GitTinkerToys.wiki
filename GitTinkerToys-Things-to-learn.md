@@ -12,5 +12,33 @@
 - git remote add origin https://github.com/abhishekkhare/GitTinkerToys.git --> attaching the local repository to remote.
 - git push -u origin master --> Pushing everything committed till now to the remote repository.
 
+### Git Setup and Short Cuts
+- git --version --> Provides information about the current version of git.
+- git config --global user.name "Abhishek Khare" --> Sets up your name in git.
+- git config --global user.email "abhishek.khare@anymail.com" --> Set up your email in git.
+- git config --global alias.ff "log --format=fuller" --> Sets up `git ff` as a alias for `git log --format=fuller`
+- git config --global alias.lol "log --pretty=oneline --abbrev-commit --graph --decorate --all --date-order" 
+- git config --global alias.lola "log --pretty=oneline --abbrev-commit --graph --decorate --all"
+- git config --list --> lists all the configuration setup.
+
+### Steps to add a files  to master branch
+- vim foo --> add a new file to your directory
+- git status --> List which files are staged, unstaged, and untracked. Currently we have only one unstaged file foo.
+- git add foo --> Stage all changes in <file> for the next commit.
+- git commit -m "Adding foo for the first time" --> Record changes to the repository along with the message.
+- git push --> push the current committed changes to the remote repository.
+
+**Note:** Your changes in the foo file are now available in the remote repository.
+
+### Steps to transfer only a few changes to remote.
+- vim foo
+
+
+
+ 
+
+
+
+
 
 
