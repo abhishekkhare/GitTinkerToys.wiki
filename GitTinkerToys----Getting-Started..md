@@ -42,15 +42,3 @@
 
 - git add foo
 - git commit -m "changes were made to foo for 2nd time"
-
-### 
-
-
-
- 
-
-
-
-
-
-
