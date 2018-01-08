@@ -3,3 +3,5 @@
 [GITHUB PULL REQUEST, Branching, Merging & Team Workflow](https://www.youtube.com/watch?v=oFYyTZwMyAg)
 
 [Squashing multiple commits into one with GIT](https://www.youtube.com/watch?v=2E23I9PzplM)
+
+[Rebase](https://www.youtube.com/watch?v=cSf8cO0WB4o)
