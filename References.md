@@ -1,3 +1,5 @@
 [Git basics](https://www.youtube.com/watch?v=HVsySz-h9r4)
+
 [GITHUB PULL REQUEST, Branching, Merging & Team Workflow](https://www.youtube.com/watch?v=oFYyTZwMyAg)
+
 [Squashing multiple commits into one with GIT](https://www.youtube.com/watch?v=2E23I9PzplM)
