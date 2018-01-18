@@ -32,7 +32,7 @@
 - git add file2 
 - git status
 - git commit -m "adding file2 for chap2-5"
-- git lol
+- git lol --> See [My .gitconfig](https://github.com/abhishekkhare/GitTinkerToys/wiki/My-.gitconfig)
 - touch file3
 - vim file3
 - git status
@@ -42,5 +42,26 @@
 
 **This command takes your staging area and uses it for the commit.The same commit-message editor fires up, but it already contains the message of your previous commit. You can edit the message the same as always, but it overwrites your previous commit. You end up with a single commit – the second commit replaces the results of
 the first.**
-- git lol --> notice that the tree has not changed.
-- 
+- git lol --> notice that the structure tree has not changed, no new node added.
+- vim file4 --> create a new file and add text to it.
+- vim file3 --> edit an existing file.
+- git status --> Changes not staged for commit:file3[M] | Untracked files:file4
+- git add * --> add all tracked and untracked files to the staging area.
+- git status --> Changes to be committed: file3[M] | file4[N]
+- git reset HEAD file4 --> Moves file4 from staging area back to untracked file **Unstaging a Staged File**
+- git status --> Changes to be committed: file3[M] | Untracked files: file4.
+- git reset HEAD file3 --> Moves file3 from staging area back to working directory.
+- git status --> Changes not staged for commit: file3[M] | Untracked files: file4.
+- git checkout -- file3 --> evert it back to what it looked like when you last committed. **Unmodifying a Modified File**
+- git status --> Untracked files: file4
+- vim file3 --> notice your previous changes have been reverted back.
+- rm file4
+- git status --> nothing to commit, working tree clean.
+
+### Working with Remotes
+- git remote --> It lists the shortnames of each remote handle you’ve specified. If you’ve cloned your repository, you should at least see origin.
+- git remote -v --> shows you the URLs that Git has stored for the shortname to be used when reading and writing to that remote.
+- git push --> Moved changes that have been committed to your local repository to the remote repository.
+- git remote show origin --> provides more information about the remote.
+
+
