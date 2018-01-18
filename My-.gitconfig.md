@@ -16,7 +16,6 @@
         
         st = status
 
-
         ff = log --format=fuller
 
 [user]
