@@ -50,7 +50,7 @@
 - git checkout -b < new branch name >
 - git checkout < existing branch name >
 - git branch 
-- git branch -d < name of the branch >
+- git branch -d < name of the branch > --> delete the local branch.
 - git branch -a --> lists all the branches
 
 
@@ -93,8 +93,10 @@ Push
 - git fetch -p
 
 **Pull**
-- git pull
 - Its a combination of Fetch and Merge.
+- git pull
+- git pull --all --> This will update all tracking branches.
+- git pull --rebase --> does a git pull and then applies all the changes we have committed.
 
 **Remote**
 - git remote -v —>
@@ -102,3 +104,18 @@ Push
 - git remote show origin
 - 
 
+*Merging in local**
+- git checkout master
+- git pull
+- git merge <branch to be merged> 
+- git push 
+- Delete the branch on Remote using the UI
+- git branch -d <branch that has been merged>
+- git fetch -p
+
+- git checkout master
+- git pull —all
+- git merge <branch to be merged> 
+- git push 
+- git branch -d <branch that has been merged>
+- git push origin :<branch that has been merged> —> The remote branch has been deleted
