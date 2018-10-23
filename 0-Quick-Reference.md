@@ -104,7 +104,7 @@ Push
 - git remote show origin
 - 
 
-*Merging in local**
+**Merging in local**
 - git checkout master
 - git pull
 - git merge <branch to be merged> 
