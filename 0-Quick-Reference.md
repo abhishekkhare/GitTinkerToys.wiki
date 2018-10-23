@@ -31,7 +31,7 @@
 
 **Show**
 - git show —> shows the last commit and diff
-- Git show < commit ID > —> what was changed in that particular commit.
+- git show < commit ID > —> what was changed in that particular commit.
 
 **Ignoring Files**
 - ???
@@ -80,24 +80,24 @@
 - git reflog 
 
 **Clone**
-- Git clone < repository >
-- Git clone < repository > < localFolderName >
+- git clone < repository >
+- git clone < repository > < localFolderName >
 
 Push
-- Git push —> pushes the current branch to the remote.
-- Git push - f —> ?????
+- git push —> pushes the current branch to the remote.
+- git push - f —> ?????
 
 **Fetch**
-- Git fetch
-- Git fetch -p
+- git fetch
+- git fetch -p
 
 **Pull**
-- Git pull
+- git pull
 - Its a combination of Fetch and Merge.
 
 **Remote**
-- Git remote -v —>
-- Git remote set-url origin < new url >
+- git remote -v —>
+- git remote set-url origin < new url >
 - git remote show origin
 - 
 
