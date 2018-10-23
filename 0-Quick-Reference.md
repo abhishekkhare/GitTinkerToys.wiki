@@ -51,6 +51,7 @@
 - git checkout < existing branch name >
 - git branch 
 - git branch -d < name of the branch >
+- git branch -a --> lists all the branches
 
 
 **Merge**
