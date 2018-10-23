@@ -7,3 +7,5 @@
 [Rebase](https://www.youtube.com/watch?v=cSf8cO0WB4o)
 
 [GitTinkerToys](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+
+[Advanced Git Tutorial](https://www.youtube.com/watch?v=0SJCYPsef54)
