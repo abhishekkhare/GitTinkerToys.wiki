@@ -1,12 +1,102 @@
-git show
+**Initialization**
+- git init <project folder>
 
-git diff
+**States**
+- Working - All the files and folders in your directory. These files may or may not be managed by git.
+- Staging Area - Preparing the files that have been changed for final commit.
+- Repository - This contains all the committed or saved changes.
+- Remote - 
 
-git commit --amend 
+**Add**
+- git add <filename>
+- git add . —> all files in this repository.
+- git add -u —> only updates
+- git add -A —> all kinds of modification will be picked up
+- Add moves the files from Working state to Staging state
 
-git commit --amend --reset
+**Commit**
+- git commit -m “<Message>”
+- git commit —amend
+- git commit —amend —reset
+- git commit -am “<Message>” —> adds the modified file to staging and then commits it.
+- Moves changes from Staging to Repository stage.
 
-git add -A
+**Rename**
+- git mv <old filename> <new file name>
+- git commit -m “<Message>”
 
-git add -u
+**Delete**
+- git rm <filename>
+- git commit -m “<Message>”
+
+**Show**
+- git show —> shows the last commit and diff
+- Git show <commit ID> —> what was changed in that particular commit.
+
+**Ignoring Files**
+- 
+
+**Other Commands**
+- git ls-files —> lists all the files that are tracked by git
+- git reset HEAD <filename> —> the staged file is reset. That means it reverts the changes from staged to working.
+- git checkout — <filename> —> reverts the file from repository to Working directory.
+
+**Differences**
+- git diff <pointer1> <pointer2>
+- git difftool  <pointer1> <pointer2>
+- git diff —> compares the current changes and the current HEAD.
+
+**Branch**
+- git checkout -b <new branch name>
+- git checkout <existing branch name>
+- git branch 
+- git branch -d <name of the branch>
+
+
+**Merge**
+- Fast Forward —> 
+- Automatic —>
+- Manual —>
+- git merge <branch name> —> Fast Forward.
+- 
+
+**Conflict Resolution**
+- 
+
+**Tagging**
+- 
+
+**Stashing**
+- git stash 
+- git stash list
+- git stash pop —> git stash apply + git stash drop
+
+**Reset** 
+- git reset <commit ID> —soft —> it changes where HEAD is pointing to but no change to the index, after the command HEAD would point to the commit ID passed.
+- git reset <commit ID> —mixed —> This option is the default option. It changes where HEAD is pointing to but also changes the index location. This would unstage the changes you had earlier, but they will still be available.
+- git reset <commit ID> —hard —> same as —mixed, but it modifies the working directory too. Which means the changes are not only unstated, but they are removed from the working directory.
+
+**Reflog**
+- git reflog 
+
+**Clone**
+- Git clone <repository>
+- Git clone <repository> <localFolderName>
+
+Push
+- Git push —> pushes the current branch to the remote.
+- Git push - f —> ?????
+
+**Fetch**
+- Git fetch
+- Git fetch -p
+
+**Pull**
+- Git pull
+- Its a combination of Fetch and Merge.
+**Remote**
+- Git remote -v —>
+- Git remote set-url origin <new url>
+- git remote show origin
+- 
 
