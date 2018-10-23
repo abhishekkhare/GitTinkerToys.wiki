@@ -34,7 +34,7 @@
 - Git show <commit ID> —> what was changed in that particular commit.
 
 **Ignoring Files**
-- 
+- ???
 
 **Other Commands**
 - git ls-files —> lists all the files that are tracked by git
@@ -61,10 +61,10 @@
 - 
 
 **Conflict Resolution**
-- 
+- ????
 
 **Tagging**
-- 
+- ????
 
 **Stashing**
 - git stash 
@@ -94,6 +94,7 @@ Push
 **Pull**
 - Git pull
 - Its a combination of Fetch and Merge.
+
 **Remote**
 - Git remote -v —>
 - Git remote set-url origin <new url>
