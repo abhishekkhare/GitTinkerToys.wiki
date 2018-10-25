@@ -119,3 +119,16 @@ Push
 - git push 
 - git branch -d <branch that has been merged>
 - git push origin :<branch that has been merged> —> The remote branch has been deleted
+
+**Tag**
+- git tag - list all the tags that you currently have.
+- git tag < name of the tag > < branch name > —> simple tag
+- git tag -a <name of the tag> -m “< tag message >” < commitID > —> annotated tag
+- git show < tag name >
+- git push origin < tag name >
+- git push —tags —> push all tags
+- git tag -d < tag name >
+- git push origin :< tag name >
+- git tag -f < tag name > < commitID >
+
+
