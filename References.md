@@ -9,3 +9,5 @@
 [GitTinkerToys](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
 
 [Advanced Git Tutorial](https://www.youtube.com/watch?v=0SJCYPsef54)
+
+[Git Log Live](https://gist.github.com/tlberglund/3714970#file-git-loglive)
