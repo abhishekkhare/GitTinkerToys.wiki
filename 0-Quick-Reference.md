@@ -131,4 +131,12 @@ Push
 - git push origin :< tag name >
 - git tag -f < tag name > < commitID >
 
+**Rebase**
+
+**Interactive Rebase**
+- git rebase - i
+- git rebase -I HEAD-<number>. —> how many commits to go back to
+
+**Cherry Pick**
+- ??????
 
