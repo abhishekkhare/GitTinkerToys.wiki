@@ -11,3 +11,5 @@
 [Advanced Git Tutorial](https://www.youtube.com/watch?v=0SJCYPsef54)
 
 [Git Log Live](https://gist.github.com/tlberglund/3714970#file-git-loglive)
+
+[How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
